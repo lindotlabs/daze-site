@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daze — 支援中心</title>
+<meta name="description" content="Daze 支援中心。重要日子倒數 App，記住每一個值得紀念的日子。有任何問題歡迎聯絡我們。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F5F6F8;
+    --surface:#FFFFFF;
+    --ink:#262C38;
+    --muted:#737B89;
+    --accent:#5A5FA6;
+    --accent-soft:#EEEFF7;
+    --line:#E4E7EC;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    padding:0 24px;
+  }
+  .wrap{max-width:720px;margin:0 auto;}
+
+  /* Header */
+  header{padding:80px 0 56px;border-bottom:1px solid var(--line);}
+  .daycount{
+    font-family:"Space Mono",monospace;
+    font-size:.8rem;
+    letter-spacing:.18em;
+    color:var(--accent);
+    text-transform:uppercase;
+    display:inline-block;
+    padding:6px 14px;
+    background:var(--accent-soft);
+    border-radius:100px;
+    margin-bottom:28px;
+  }
+  h1{
+    font-family:"Noto Serif TC",serif;
+    font-weight:700;
+    font-size:2.6rem;
+    letter-spacing:-.01em;
+    margin-bottom:14px;
+  }
+  .tagline{font-size:1.15rem;color:var(--muted);max-width:34ch;}
+
+  /* Sections */
+  section{padding:52px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{
+    font-family:"Space Mono",monospace;
+    font-size:.72rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:18px;
+  }
+  h2{
+    font-family:"Noto Serif TC",serif;
+    font-weight:500;
+    font-size:1.55rem;
+    margin-bottom:20px;
+  }
+
+  /* Contact card */
+  .contact{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:32px;
+  }
+  .contact p{color:var(--muted);margin-bottom:20px;}
+  .mail{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Space Mono",monospace;
+    font-size:1.05rem;
+    color:var(--ink);
+    text-decoration:none;
+    padding:14px 22px;
+    border:1px solid var(--accent);
+    border-radius:100px;
+    transition:background .18s ease,color .18s ease;
+  }
+  .mail:hover,.mail:focus-visible{background:var(--accent);color:#fff;outline:none;}
+  .mail:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+  /* FAQ */
+  .faq-item{padding:22px 0;border-top:1px solid var(--line);}
+  .faq-item:first-child{border-top:none;}
+  .faq-q{font-weight:700;font-size:1.05rem;margin-bottom:8px;}
+  .faq-a{color:var(--muted);}
+  .faq-a a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
+
+  /* Footer */
+  footer{padding:48px 0 72px;color:var(--muted);font-size:.9rem;}
+  footer a{color:var(--accent);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  .foot-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-bottom:12px;}
+
+  @media (max-width:560px){
+    header{padding:56px 0 40px;}
+    h1{font-size:2.05rem;}
+    .contact{padding:24px;}
+    section{padding:40px 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="daycount">Support · Daze</span>
+    <h1>需要協助嗎？</h1>
+    <p class="tagline">Daze 幫你記住每一個重要的日子。這裡有你需要的解答。</p>
+  </header>
+
+  <section>
+    <div class="eyebrow">Contact</div>
+    <h2>聯絡我們</h2>
+    <div class="contact">
+      <p>有任何問題、建議或遇到狀況，歡迎直接寫信給我們。我們會盡快回覆。</p>
+      <a class="mail" href="mailto:lindotlabs@gmail.com">✉&nbsp;&nbsp;lindotlabs@gmail.com</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">FAQ</div>
+    <h2>常見問題</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">如何新增一個日子？</div>
+      <div class="faq-a">打開 Daze，點擊新增按鈕，輸入日子的名稱與日期，儲存後就會自動開始計算距離今天還有幾天，或已經過了幾天。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">如何開啟提醒通知？</div>
+      <div class="faq-a">在新增或編輯日子時開啟提醒選項。首次使用時，請於系統跳出詢問時允許 Daze 傳送通知；若先前關閉了，可到「設定 → 通知 → Daze」重新開啟。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">如何把日子加到主畫面小元件？</div>
+      <div class="faq-a">長按主畫面空白處進入編輯模式，點左上角的加號，搜尋 Daze，選擇喜歡的小元件尺寸加入，即可不用打開 App 就隨時查看倒數。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">我的資料安全嗎？</div>
+      <div class="faq-a">非常安全。Daze 完全在你的裝置上運作，不需連網、不收集任何個人資料。詳情請見我們的<a href="privacy.html">隱私政策</a>。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">換手機後資料還在嗎？</div>
+      <div class="faq-a">Daze 的資料儲存在裝置本機。換機時，請透過裝置本身的備份與轉移功能一併還原。</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-row">
+      <a href="privacy.html">隱私政策</a>
+      <span>·</span>
+      <a href="mailto:lindotlabs@gmail.com">聯絡我們</a>
+    </div>
+    <div>© 2026 Lindot Labs · Daze</div>
+  </footer>
+
+</div>
+</body>
+</html>
