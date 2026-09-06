@@ -1,199 +1,113 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daze — 隱私政策</title>
-<meta name="description" content="Daze 隱私政策。Daze 完全在你的裝置上運作，不收集、不傳輸、不儲存任何個人資料。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Space+Mono&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper:#F5F6F8;
-    --surface:#FFFFFF;
-    --ink:#262C38;
-    --muted:#737B89;
-    --accent:#5A5FA6;
-    --accent-soft:#EEEFF7;
-    --line:#E4E7EC;
-    --radius:16px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-    background:var(--paper);
-    color:var(--ink);
-    line-height:1.8;
-    -webkit-font-smoothing:antialiased;
-    padding:0 24px;
-  }
-  .wrap{max-width:720px;margin:0 auto;}
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/daze-site/_next/static/css/index.BZ7XIRRI.css" data-rsc-css-href="/daze-site/_next/static/css/index.BZ7XIRRI.css" data-precedence="vite-rsc/importer-resources"/><title>Privacy Policy | Daze</title><meta name="description" content="Daze 如何保護你的重要日子與個人隱私。"/><meta property="og:title" content="Daze - 每個日子，都值得被記住"/><meta property="og:description" content="用最簡單的方式，記住每一個值得期待與紀念的日子。"/><meta property="og:type" content="website"/><meta property="og:image" content="https://lindotlabs.github.io/daze-site/og.png"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Daze - 每個日子，都值得被記住"/><meta name="twitter:description" content="倒數、累計、提醒與桌面小元件。簡單、離線、沒有廣告。"/><meta name="twitter:image" content="https://lindotlabs.github.io/daze-site/og.png"/><link rel="icon" href="/daze-site/daze/icon.png"/><link rel="apple-touch-icon" href="/daze-site/daze/icon.png"/>
+<link rel="preload" href="/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-a57c9413.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-95d8bdf5.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-53435720.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-e911c2d9.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-a57c9413.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
-  header{padding:80px 0 40px;border-bottom:1px solid var(--line);}
-  .badge{
-    font-family:"Space Mono",monospace;
-    font-size:.8rem;
-    letter-spacing:.18em;
-    color:var(--accent);
-    text-transform:uppercase;
-    display:inline-block;
-    padding:6px 14px;
-    background:var(--accent-soft);
-    border-radius:100px;
-    margin-bottom:28px;
-  }
-  h1{
-    font-family:"Noto Serif TC",serif;
-    font-weight:700;
-    font-size:2.4rem;
-    letter-spacing:-.01em;
-    margin-bottom:12px;
-  }
-  .meta{font-family:"Space Mono",monospace;font-size:.82rem;color:var(--muted);letter-spacing:.03em;}
+@font-face {
+  font-family: 'Space Grotesk Fallback';
+  src: local("Arial");
+  ascent-override: 89.71%;
+  descent-override: 26.62%;
+  line-gap-override: 0.00%;
+  size-adjust: 109.69%;
+}
 
-  /* Highlight statement */
-  .highlight{
-    background:var(--surface);
-    border:1px solid var(--line);
-    border-left:3px solid var(--accent);
-    border-radius:var(--radius);
-    padding:28px 30px;
-    margin:44px 0;
-    font-size:1.1rem;
-    line-height:1.7;
-  }
-  .highlight strong{color:var(--accent);}
+.__font_space_grotesk_1w43504 { font-family: 'Space Grotesk', 'Space Grotesk Fallback'; font-style: normal; }
 
-  article{padding-bottom:24px;}
-  .clause{padding:30px 0;border-bottom:1px solid var(--line);}
-  .clause:last-child{border-bottom:none;}
-  .clause-num{
-    font-family:"Space Mono",monospace;
-    font-size:.75rem;
-    color:var(--muted);
-    letter-spacing:.1em;
-    margin-bottom:10px;
-  }
-  h2{
-    font-family:"Noto Serif TC",serif;
-    font-weight:500;
-    font-size:1.4rem;
-    margin-bottom:14px;
-  }
-  p{color:#3D4451;margin-bottom:12px;}
-  p:last-child{margin-bottom:0;}
-  a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
-  .mailrow{
-    font-family:"Space Mono",monospace;
-    font-size:1.02rem;
-    margin-top:8px;
-  }
+.__variable_space_grotesk_1w43504 { --font-space-grotesk: 'Space Grotesk', 'Space Grotesk Fallback'; }
 
-  footer{padding:44px 0 72px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:8px;}
-  footer a{color:var(--accent);text-decoration:none;}
-  footer a:hover{text-decoration:underline;}
-  .foot-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-bottom:12px;}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-5fb012d3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-026d8f5f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-495eef15.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-af24f5ce.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-8ff363ab.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-95d8bdf5.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
-  @media (max-width:560px){
-    header{padding:56px 0 32px;}
-    h1{font-size:1.95rem;}
-    .highlight{padding:22px 24px;font-size:1.02rem;margin:32px 0;}
-    .clause{padding:24px 0;}
-  }
-  @media (prefers-reduced-motion:reduce){
-    *{transition:none!important;scroll-behavior:auto!important;}
-  }
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  src: local("Arial");
+  ascent-override: 75.79%;
+  descent-override: 22.29%;
+  line-gap-override: 0.00%;
+  size-adjust: 134.59%;
+}
+
+.__font_jetbrains_mono_0y9cikv { font-family: 'JetBrains Mono', 'JetBrains Mono Fallback'; font-style: normal; }
+
+.__variable_jetbrains_mono_0y9cikv { --font-jetbrains-mono: 'JetBrains Mono', 'JetBrains Mono Fallback'; }
 </style>
-</head>
-<body>
-<div class="wrap">
-
-  <header>
-    <span class="badge">Privacy · Daze</span>
-    <h1>隱私政策</h1>
-    <p class="meta">生效日期：2026 年 7 月 16 日</p>
-  </header>
-
-  <div class="highlight">
-    Daze 完全在你的裝置上運作。我們<strong>不收集、不傳輸、也不儲存</strong>你的任何個人資料。你在 App 中建立的一切，都只留在你自己的裝置裡。
-  </div>
-
-  <article>
-
-    <div class="clause">
-      <div class="clause-num">01</div>
-      <h2>關於本政策</h2>
-      <p>Daze（以下稱「本 App」）由 Lindot Labs（以下稱「我們」）開發與提供。我們重視你的隱私。本隱私政策說明本 App 如何處理你的資訊。使用本 App 即表示你同意本政策所述的做法。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">02</div>
-      <h2>我們不收集任何個人資料</h2>
-      <p>本 App 不會向你索取、收集或要求註冊任何個人資訊。你在本 App 中建立的所有內容——包括日子的名稱、日期與提醒設定——都只儲存在你的裝置本機，不會傳送到我們或任何第三方的伺服器。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">03</div>
-      <h2>本 App 不需連網</h2>
-      <p>本 App 的所有功能皆可在完全離線的狀態下使用。本 App 不會將你的任何資料傳送至外部，也不會在背景上傳或下載你的個人資訊。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">04</div>
-      <h2>通知提醒</h2>
-      <p>若你選擇啟用提醒，通知將由你的裝置在本機排程並顯示。這些提醒完全在你的裝置上處理，不涉及任何伺服器、雲端服務或第三方。你可以隨時在裝置的系統設定中關閉通知。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">05</div>
-      <h2>主畫面小元件</h2>
-      <p>本 App 的主畫面小元件（Widget）所顯示的內容，同樣來自你裝置本機儲存的資料，不會對外傳輸。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">06</div>
-      <h2>第三方服務</h2>
-      <p>本 App 不整合任何第三方分析、廣告、追蹤或資料收集服務。我們沒有任何第三方合作夥伴會透過本 App 取得你的資料。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">07</div>
-      <h2>兒童隱私</h2>
-      <p>由於本 App 不收集任何使用者資料，因此適合所有年齡層使用，也不會收集或處理任何兒童的個人資訊。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">08</div>
-      <h2>你的資料控制權</h2>
-      <p>你隨時可以在本 App 內刪除你所建立的任何日子。若你將本 App 從裝置上移除，所有儲存在本機的相關資料也會一併刪除。你的資料始終在你的掌控之中。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">09</div>
-      <h2>本政策的變更</h2>
-      <p>若我們日後更新本隱私政策，將於本頁面公布修訂後的內容，並更新上方的生效日期。建議你不時查閱本頁面，以了解最新的隱私做法。</p>
-    </div>
-
-    <div class="clause">
-      <div class="clause-num">10</div>
-      <h2>聯絡我們</h2>
-      <p>如果你對本隱私政策有任何疑問，歡迎與我們聯絡：</p>
-      <p class="mailrow"><a href="mailto:lindotlabs@gmail.com">lindotlabs@gmail.com</a></p>
-    </div>
-
-  </article>
-
-  <footer>
-    <div class="foot-row">
-      <a href="index.html">支援中心</a>
-      <span>·</span>
-      <a href="mailto:lindotlabs@gmail.com">聯絡我們</a>
-    </div>
-    <div>© 2026 Lindot Labs · Daze</div>
-  </footer>
-
-</div>
-</body>
-</html>
+<link rel="canonical" href="https://lindotlabs.github.io/daze-site/privacy.html"></head><body class="__variable_space_grotesk_1w43504 __variable_jetbrains_mono_0y9cikv antialiased"><main class="legal-page"><a href="/daze-site/" class="brand" aria-label="Back to Daze home"><img src="/daze-site/daze/icon.png" alt="" width="40" height="40" loading="lazy" decoding="async" data-nimg="1"/><span>Daze</span></a><h1>你的日子，只屬於你。</h1><p class="lede">Daze 完全離線運作，不會收集、上傳或分享你的個人資料。</p><p class="legal-meta">Last updated <!-- -->July 16, 2026</p><article><h2>關於本政策</h2><p>Daze（以下稱「本 App」）由 Lindot Labs（以下稱「我們」）開發與提供。本政策說明本 App 如何處理你的資訊。</p><h2>我們不收集任何個人資料</h2><p>本 App 不會向你索取、收集或要求註冊任何個人資訊，也不會收集使用紀錄、分析資料或診斷資料。</p><h2>所有內容留在裝置上</h2><p>你建立的日子、日期與提醒設定都儲存在裝置本機，不會傳送到我們或任何第三方伺服器。</p><h2>本 App 不需連網</h2><p>Daze 的所有功能皆可在離線狀態下使用，不會在背景上傳或下載你的個人資訊。</p><h2>通知與小元件</h2><p>提醒通知由裝置在本機排程與顯示；桌面小元件只會讀取 Daze 在本機保存的日子。兩者都不涉及外部伺服器。</p><h2>第三方服務</h2><p>Daze 沒有帳號、廣告、第三方分析工具、追蹤工具或其他資料收集服務。</p><h2>兒童隱私</h2><p>由於 Daze 不收集任何使用者資料，因此不會收集或處理任何兒童的個人資訊。</p><h2>你的資料控制權</h2><p>你可以在 App 內刪除任何日子，也可以隨時在系統設定中關閉通知。若移除 App，所有儲存在本機的相關資料也會一併刪除。</p><h2>本政策的變更</h2><p>若我們更新本政策，將在本頁公布修訂內容並更新生效日期。</p><h2>聯絡我們</h2><p>如果你對隱私權政策有任何疑問，請寄信至 <a href="mailto:lindotlabs@gmail.com">lindotlabs@gmail.com</a>。</p></article></main></body></html>

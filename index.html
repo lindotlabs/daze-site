@@ -1,182 +1,113 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daze — 支援中心</title>
-<meta name="description" content="Daze 支援中心。重要日子倒數 App，記住每一個值得紀念的日子。有任何問題歡迎聯絡我們。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Space+Mono&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper:#F5F6F8;
-    --surface:#FFFFFF;
-    --ink:#262C38;
-    --muted:#737B89;
-    --accent:#5A5FA6;
-    --accent-soft:#EEEFF7;
-    --line:#E4E7EC;
-    --radius:16px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-    background:var(--paper);
-    color:var(--ink);
-    line-height:1.75;
-    -webkit-font-smoothing:antialiased;
-    padding:0 24px;
-  }
-  .wrap{max-width:720px;margin:0 auto;}
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/daze-site/_next/static/css/index.BZ7XIRRI.css" data-rsc-css-href="/daze-site/_next/static/css/index.BZ7XIRRI.css" data-precedence="vite-rsc/importer-resources"/><title>Daze - 每個日子，都值得被記住</title><meta name="description" content="用最簡單的方式，記住生命中每一個重要的日子。倒數、累計、提醒與桌面小元件，完全離線且尊重隱私。"/><meta property="og:title" content="Daze - 每個日子，都值得被記住"/><meta property="og:description" content="用最簡單的方式，記住每一個值得期待與紀念的日子。"/><meta property="og:type" content="website"/><meta property="og:image" content="https://lindotlabs.github.io/daze-site/og.png"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Daze - 每個日子，都值得被記住"/><meta name="twitter:description" content="倒數、累計、提醒與桌面小元件。簡單、離線、沒有廣告。"/><meta name="twitter:image" content="https://lindotlabs.github.io/daze-site/og.png"/><link rel="icon" href="/daze-site/daze/icon.png"/><link rel="apple-touch-icon" href="/daze-site/daze/icon.png"/>
+<link rel="preload" href="/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-a57c9413.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-95d8bdf5.woff2" as="font" type="font/woff2" crossorigin />
+<style data-vinext-fonts>/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-53435720.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-e911c2d9.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/space-grotesk-feef4dc31705/space-grotesk-a57c9413.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
-  /* Header */
-  header{padding:80px 0 56px;border-bottom:1px solid var(--line);}
-  .daycount{
-    font-family:"Space Mono",monospace;
-    font-size:.8rem;
-    letter-spacing:.18em;
-    color:var(--accent);
-    text-transform:uppercase;
-    display:inline-block;
-    padding:6px 14px;
-    background:var(--accent-soft);
-    border-radius:100px;
-    margin-bottom:28px;
-  }
-  h1{
-    font-family:"Noto Serif TC",serif;
-    font-weight:700;
-    font-size:2.6rem;
-    letter-spacing:-.01em;
-    margin-bottom:14px;
-  }
-  .tagline{font-size:1.15rem;color:var(--muted);max-width:34ch;}
+@font-face {
+  font-family: 'Space Grotesk Fallback';
+  src: local("Arial");
+  ascent-override: 89.71%;
+  descent-override: 26.62%;
+  line-gap-override: 0.00%;
+  size-adjust: 109.69%;
+}
 
-  /* Sections */
-  section{padding:52px 0;border-bottom:1px solid var(--line);}
-  section:last-of-type{border-bottom:none;}
-  .eyebrow{
-    font-family:"Space Mono",monospace;
-    font-size:.72rem;
-    letter-spacing:.16em;
-    text-transform:uppercase;
-    color:var(--muted);
-    margin-bottom:18px;
-  }
-  h2{
-    font-family:"Noto Serif TC",serif;
-    font-weight:500;
-    font-size:1.55rem;
-    margin-bottom:20px;
-  }
+.__font_space_grotesk_1w43504 { font-family: 'Space Grotesk', 'Space Grotesk Fallback'; font-style: normal; }
 
-  /* Contact card */
-  .contact{
-    background:var(--surface);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    padding:32px;
-  }
-  .contact p{color:var(--muted);margin-bottom:20px;}
-  .mail{
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
-    font-family:"Space Mono",monospace;
-    font-size:1.05rem;
-    color:var(--ink);
-    text-decoration:none;
-    padding:14px 22px;
-    border:1px solid var(--accent);
-    border-radius:100px;
-    transition:background .18s ease,color .18s ease;
-  }
-  .mail:hover,.mail:focus-visible{background:var(--accent);color:#fff;outline:none;}
-  .mail:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.__variable_space_grotesk_1w43504 { --font-space-grotesk: 'Space Grotesk', 'Space Grotesk Fallback'; }
 
-  /* FAQ */
-  .faq-item{padding:22px 0;border-top:1px solid var(--line);}
-  .faq-item:first-child{border-top:none;}
-  .faq-q{font-weight:700;font-size:1.05rem;margin-bottom:8px;}
-  .faq-a{color:var(--muted);}
-  .faq-a a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-5fb012d3.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-026d8f5f.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-495eef15.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-af24f5ce.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-8ff363ab.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url(/daze-site/_next/static/_vinext_fonts/jetbrains-mono-2078f77a4995/jetbrains-mono-95d8bdf5.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
-  /* Footer */
-  footer{padding:48px 0 72px;color:var(--muted);font-size:.9rem;}
-  footer a{color:var(--accent);text-decoration:none;}
-  footer a:hover{text-decoration:underline;}
-  .foot-row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-bottom:12px;}
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  src: local("Arial");
+  ascent-override: 75.79%;
+  descent-override: 22.29%;
+  line-gap-override: 0.00%;
+  size-adjust: 134.59%;
+}
 
-  @media (max-width:560px){
-    header{padding:56px 0 40px;}
-    h1{font-size:2.05rem;}
-    .contact{padding:24px;}
-    section{padding:40px 0;}
-  }
-  @media (prefers-reduced-motion:reduce){
-    *{transition:none!important;scroll-behavior:auto!important;}
-  }
+.__font_jetbrains_mono_0y9cikv { font-family: 'JetBrains Mono', 'JetBrains Mono Fallback'; font-style: normal; }
+
+.__variable_jetbrains_mono_0y9cikv { --font-jetbrains-mono: 'JetBrains Mono', 'JetBrains Mono Fallback'; }
 </style>
-</head>
-<body>
-<div class="wrap">
-
-  <header>
-    <span class="daycount">Support · Daze</span>
-    <h1>需要協助嗎？</h1>
-    <p class="tagline">Daze 幫你記住每一個重要的日子。這裡有你需要的解答。</p>
-  </header>
-
-  <section>
-    <div class="eyebrow">Contact</div>
-    <h2>聯絡我們</h2>
-    <div class="contact">
-      <p>有任何問題、建議或遇到狀況，歡迎直接寫信給我們。我們會盡快回覆。</p>
-      <a class="mail" href="mailto:lindotlabs@gmail.com">✉&nbsp;&nbsp;lindotlabs@gmail.com</a>
-    </div>
-  </section>
-
-  <section>
-    <div class="eyebrow">FAQ</div>
-    <h2>常見問題</h2>
-
-    <div class="faq-item">
-      <div class="faq-q">如何新增一個日子？</div>
-      <div class="faq-a">打開 Daze，點擊新增按鈕，輸入日子的名稱與日期，儲存後就會自動開始計算距離今天還有幾天，或已經過了幾天。</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q">如何開啟提醒通知？</div>
-      <div class="faq-a">在新增或編輯日子時開啟提醒選項。首次使用時，請於系統跳出詢問時允許 Daze 傳送通知；若先前關閉了，可到「設定 → 通知 → Daze」重新開啟。</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q">如何把日子加到主畫面小元件？</div>
-      <div class="faq-a">長按主畫面空白處進入編輯模式，點左上角的加號，搜尋 Daze，選擇喜歡的小元件尺寸加入，即可不用打開 App 就隨時查看倒數。</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q">我的資料安全嗎？</div>
-      <div class="faq-a">非常安全。Daze 完全在你的裝置上運作，不需連網、不收集任何個人資料。詳情請見我們的<a href="privacy.html">隱私政策</a>。</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q">換手機後資料還在嗎？</div>
-      <div class="faq-a">Daze 的資料儲存在裝置本機。換機時，請透過裝置本身的備份與轉移功能一併還原。</div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="foot-row">
-      <a href="privacy.html">隱私政策</a>
-      <span>·</span>
-      <a href="mailto:lindotlabs@gmail.com">聯絡我們</a>
-    </div>
-    <div>© 2026 Lindot Labs · Daze</div>
-  </footer>
-
-</div>
-</body>
-</html>
+<link rel="canonical" href="https://lindotlabs.github.io/daze-site/"></head><body class="__variable_space_grotesk_1w43504 __variable_jetbrains_mono_0y9cikv antialiased"><main><header class="site-header"><a class="brand" href="#top" aria-label="Daze home"><img src="/daze-site/daze/icon.png" alt="" width="40" height="40" loading="eager" fetchPriority="high" decoding="async" data-nimg="1"/><span>Daze</span></a><nav aria-label="Main navigation"><a href="#why">關於 Daze</a><a href="#features">功能</a><a href="support.html">支援</a></nav><a class="nav-cta" href="https://apps.apple.com/app/daze/6786171349" target="_blank" rel="noreferrer">預訂 Daze</a></header><section class="hero" id="top"><div class="hero-copy reveal"><p class="eyebrow">倒數，也記住已經走過的日子</p><h1>每個日子，都值得被記住。</h1><p class="hero-text">重要的日子，交給 Daze。你只管好好生活。</p><div class="hero-actions"><a class="store-button" href="https://apps.apple.com/app/daze/6786171349" target="_blank" rel="noreferrer" aria-label="在 App Store 查看 Daze"><span class="apple-mark" aria-hidden="true"></span><span><small>即將於</small>App Store 推出</span></a><a class="text-link" href="#why">認識 Daze <span aria-hidden="true">→</span></a></div></div><div class="hero-visual reveal reveal-late" aria-label="Daze app preview"><div class="halo halo-one"></div><div class="halo halo-two"></div><img src="/daze-site/daze/screen-colors.webp" alt="Daze 淺色與深色介面" width="314" height="680" loading="eager" fetchPriority="high" decoding="async" class="phone phone-back" data-nimg="1"/><img src="/daze-site/daze/screen-widget.webp" alt="Daze 桌面小元件" width="314" height="680" loading="eager" fetchPriority="high" decoding="async" class="phone phone-front" data-nimg="1"/></div></section><section class="promise" id="why"><p>你不是在數日子。</p><h2>你是在靠近。</h2><p class="promise-copy">費用到期、訂閱續約、生日、紀念日，或開始一件事的那天。Daze 把零散的重要日子放回同一個畫面。</p></section><section class="moments" id="features"><div class="section-heading"><h2>你在意的，隨時看得見。</h2><p>幾秒新增，安靜陪伴。沒有多餘的複雜。</p></div><div class="moment-grid"><article class="moment moment-1"><div class="moment-image"><img src="/daze-site/daze/screen-colors.webp" alt="" width="314" height="680" loading="lazy" decoding="async" data-nimg="1"/></div><h3>你的日子，你的氛圍</h3><p>用清楚的狀態與配色，讓每一個重要日子都一眼可辨。</p></article><article class="moment moment-2"><div class="moment-image"><img src="/daze-site/daze/screen-alerts.webp" alt="" width="314" height="680" loading="lazy" decoding="async" data-nimg="1"/></div><h3>照你的節奏提醒</h3><p>自由設定提醒與重複週期，該記得的時候，Daze 會在。</p></article><article class="moment moment-3"><div class="moment-image"><img src="/daze-site/daze/screen-widget.webp" alt="" width="314" height="680" loading="lazy" decoding="async" data-nimg="1"/></div><h3>不用打開 App</h3><p>把最在意的日子放上主畫面，每次拿起手機都看得見。</p></article></div></section><section class="everywhere"><div class="orbit" aria-hidden="true"><span class="orbit-ring ring-one"></span><span class="orbit-ring ring-two"></span><img src="/daze-site/daze/icon.png" alt="" width="164" height="164" loading="lazy" decoding="async" data-nimg="1"/></div><div class="everywhere-copy"><h2>把日子，放上主畫面。</h2><p>不用打開 App，就能看見還剩幾天，或已經一起走了多久。</p><div class="device-list" aria-label="Supported surfaces"><span>iPhone</span><span>iPad</span><span>桌面小元件</span><span>離線使用</span></div></div></section><section class="privacy-block"><div><p class="eyebrow">隱私不是選項</p><h2>你的日子，只屬於你。</h2></div><div class="privacy-points"><p><strong>不用註冊。</strong> 打開就能開始，不需要建立帳號。</p><p><strong>不收集資料。</strong> 沒有追蹤，也不會上傳個人資訊。</p><p><strong>完全離線。</strong> 所有日子都留在你的裝置上。</p><a class="text-link" href="privacy.html">閱讀隱私權政策 <span aria-hidden="true">→</span></a></div></section><section class="final-cta"><img src="/daze-site/daze/icon.png" alt="Daze App 圖示" width="112" height="112" loading="lazy" decoding="async" data-nimg="1"/><h2>下一個想記住的，是哪一天？</h2><p>從今天開始，讓 Daze 陪你一起數。</p><a class="store-button" href="https://apps.apple.com/app/daze/6786171349" target="_blank" rel="noreferrer" aria-label="在 App Store 查看 Daze"><span class="apple-mark" aria-hidden="true"></span><span><small>即將於</small>App Store 推出</span></a></section><footer><div class="footer-brand"><img src="/daze-site/daze/icon.png" alt="" width="36" height="36" loading="lazy" decoding="async" data-nimg="1"/><span>Daze</span></div><div class="footer-links"><a href="support.html">支援</a><a href="privacy.html">隱私權</a><a href="terms.html">使用條款</a><a href="press-kit.html">媒體素材</a></div><p>© 2026 lindotlabs. 每個日子，都值得被記住。</p></footer></main></body></html>
